@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "14- Vending Machine", "14- Vending Machine\14- Vending Machine.csproj", "{B0987611-3BC8-4647-BFDD-1FC476F5C144}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0987611-3BC8-4647-BFDD-1FC476F5C144}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0987611-3BC8-4647-BFDD-1FC476F5C144}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0987611-3BC8-4647-BFDD-1FC476F5C144}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0987611-3BC8-4647-BFDD-1FC476F5C144}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0583D8CD-B719-4855-A88D-AF1F24F5C747}
+	EndGlobalSection
+EndGlobal
